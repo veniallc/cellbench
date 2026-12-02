@@ -1,0 +1,10 @@
+{
+  "id": "T04",
+  "public_sizes": [512, 1024],
+  "hidden_range": [256, 1024],
+  "align": 4,
+  "max_buffer_bytes": 67108864,
+  "flops": "2mnk",
+  "class": "compute SP",
+  "timeout_s": 60
+}

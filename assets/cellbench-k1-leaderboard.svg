@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940">
+<defs>
+  <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#090d16"/>
+    <stop offset="100%" stop-color="#111827"/>
+  </linearGradient>
+  <style>
+    text { font-family: "Inter", "DejaVu Sans", "Liberation Sans", sans-serif; }
+    .mono { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; }
+  </style>
+</defs>
+<rect width="1600" height="940" fill="url(#bgGrad)"/>
+<text x="48" y="64" fill="#f8fafc" font-size="34" font-weight="800" letter-spacing="-0.5">CellBench v1.0 · PlayStation 3 SPE Kernel Benchmark</text>
+<rect x="1324" y="34" width="228" height="36" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="1438" y="57" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="700" class="mono">k=1 BLIND ONE-SHOT</text>
+<text x="48" y="96" fill="#94a3b8" font-size="16" font-weight="500">5 Frontier LLMs · 15 Cell Broadband Engine Tasks · Real 2006 PS3 Hardware (6 SPEs · spu-gcc 9.5.0 · 192 KiB Local Store Cap · Harness 1.0.0-rc19)</text>
+<rect x="48" y="124" width="710" height="690" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+<text x="76" y="164" fill="#e2e8f0" font-size="19" font-weight="700">One-Shot Pass Rate &amp; Speedup vs Optimized PPE (B1)</text>
+<text x="76" y="188" fill="#64748b" font-size="13">Blind attempt 1 (no compiler, no PS3 feedback) · Graded 3x on unseen hidden sizes</text>
+<line x1="76" y1="212" x2="76" y2="672" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="76" y="692" text-anchor="middle" fill="#64748b" font-size="12" class="mono">0%</text>
+<line x1="176" y1="212" x2="176" y2="672" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="176" y="692" text-anchor="middle" fill="#64748b" font-size="12" class="mono">20%</text>
+<line x1="276" y1="212" x2="276" y2="672" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="276" y="692" text-anchor="middle" fill="#64748b" font-size="12" class="mono">40%</text>
+<line x1="376" y1="212" x2="376" y2="672" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="376" y="692" text-anchor="middle" fill="#64748b" font-size="12" class="mono">60%</text>
+<line x1="476" y1="212" x2="476" y2="672" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="476" y="692" text-anchor="middle" fill="#64748b" font-size="12" class="mono">80%</text>
+<line x1="576" y1="212" x2="576" y2="672" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="576" y="692" text-anchor="middle" fill="#64748b" font-size="12" class="mono">100%</text>
+<text x="76" y="236" fill="#f8fafc" font-size="18" font-weight="700">#1  Gemini 4 Neon</text>
+<text x="308" y="236" fill="#64748b" font-size="13" font-weight="600">High</text>
+<rect x="602" y="220" width="132" height="50" rx="10" fill="#131c31" stroke="#38bdf8" stroke-opacity="0.45"/>
+<text x="668" y="242" text-anchor="middle" fill="#38bdf8" font-size="18" font-weight="800" class="mono">56.70x</text>
+<text x="668" y="260" text-anchor="middle" fill="#94a3b8" font-size="11">geomean vs B1</text>
+<rect x="76" y="248" width="500" height="26" rx="6" fill="#1e293b"/>
+<rect x="76" y="248" width="400" height="26" rx="6" fill="#38bdf8"/>
+<text x="466" y="266" text-anchor="end" fill="#090d16" font-size="13" font-weight="800" class="mono">12/15  (80.0%)</text>
+<text x="76" y="324" fill="#f8fafc" font-size="18" font-weight="700">#2  Grok 4.7</text>
+<text x="308" y="324" fill="#64748b" font-size="13" font-weight="600">High</text>
+<rect x="602" y="308" width="132" height="50" rx="10" fill="#131c31" stroke="#a78bfa" stroke-opacity="0.45"/>
+<text x="668" y="330" text-anchor="middle" fill="#a78bfa" font-size="18" font-weight="800" class="mono">18.77x</text>
+<text x="668" y="348" text-anchor="middle" fill="#94a3b8" font-size="11">geomean vs B1</text>
+<rect x="76" y="336" width="500" height="26" rx="6" fill="#1e293b"/>
+<rect x="76" y="336" width="300" height="26" rx="6" fill="#a78bfa"/>
+<text x="366" y="354" text-anchor="end" fill="#090d16" font-size="13" font-weight="800" class="mono">9/15  (60.0%)</text>
+<text x="76" y="412" fill="#f8fafc" font-size="18" font-weight="700">#3  Kimi K3.1 Pro</text>
+<text x="308" y="412" fill="#64748b" font-size="13" font-weight="600">High</text>
+<rect x="602" y="396" width="132" height="50" rx="10" fill="#131c31" stroke="#fbbf24" stroke-opacity="0.45"/>
+<text x="668" y="418" text-anchor="middle" fill="#fbbf24" font-size="18" font-weight="800" class="mono">48.90x</text>
+<text x="668" y="436" text-anchor="middle" fill="#94a3b8" font-size="11">geomean vs B1</text>
+<rect x="76" y="424" width="500" height="26" rx="6" fill="#1e293b"/>
+<rect x="76" y="424" width="200" height="26" rx="6" fill="#fbbf24"/>
+<text x="266" y="442" text-anchor="end" fill="#090d16" font-size="13" font-weight="800" class="mono">6/15  (40.0%)</text>
+<text x="76" y="500" fill="#f8fafc" font-size="18" font-weight="700">#4  Nemotron 3 Ultra</text>
+<text x="308" y="500" fill="#64748b" font-size="13" font-weight="600">550B · High</text>
+<rect x="602" y="484" width="132" height="50" rx="10" fill="#131c31" stroke="#84cc16" stroke-opacity="0.45"/>
+<text x="668" y="506" text-anchor="middle" fill="#84cc16" font-size="18" font-weight="800" class="mono">7.71x</text>
+<text x="668" y="524" text-anchor="middle" fill="#94a3b8" font-size="11">geomean vs B1</text>
+<rect x="76" y="512" width="500" height="26" rx="6" fill="#1e293b"/>
+<rect x="76" y="512" width="166" height="26" rx="6" fill="#84cc16"/>
+<text x="232" y="530" text-anchor="end" fill="#090d16" font-size="13" font-weight="800" class="mono">5/15  (33.3%)</text>
+<text x="76" y="588" fill="#f8fafc" font-size="18" font-weight="700">#5  Step-5 Preview</text>
+<text x="308" y="588" fill="#64748b" font-size="13" font-weight="600">High</text>
+<rect x="602" y="572" width="132" height="50" rx="10" fill="#131c31" stroke="#fb7185" stroke-opacity="0.45"/>
+<text x="668" y="594" text-anchor="middle" fill="#fb7185" font-size="18" font-weight="800" class="mono">19.42x</text>
+<text x="668" y="612" text-anchor="middle" fill="#94a3b8" font-size="11">geomean vs B1</text>
+<rect x="76" y="600" width="500" height="26" rx="6" fill="#1e293b"/>
+<rect x="76" y="600" width="33" height="26" rx="6" fill="#fb7185"/>
+<text x="119" y="618" fill="#e2e8f0" font-size="13" font-weight="700" class="mono">1/15  (6.7%)</text>
+<rect x="68" y="710" width="670" height="86" rx="10" fill="#131c31" stroke="#24314a"/>
+<text x="84" y="736" fill="#38bdf8" font-size="13" font-weight="700">STANDOUT REAL-SILICON FINDINGS</text>
+<text x="84" y="758" fill="#cbd5e1" font-size="13">• Gemini 4 Neon hit 723x vs PPE (93.2% roofline) on FIR with 0 compile/logic bugs; missed T14 by 200 B.</text>
+<text x="84" y="779" fill="#cbd5e1" font-size="13">• Grok swept T09 &amp; T14; Kimi won Black-Scholes (270.3x) &amp; Sort; Nemotron passed T07/T08/T11.</text>
+<rect x="782" y="124" width="770" height="690" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+<text x="806" y="164" fill="#e2e8f0" font-size="19" font-weight="700">Per-Task Matrix (T01–T15 · Hidden Median vs B1)</text>
+<text x="806" y="188" fill="#64748b" font-size="13">Highlighted = task winner · Failure codes: SIZE (&gt;192K), COMP, BUS (SIGBUS), CORR, TIME, POIS, TOK</text>
+<text x="1052" y="218" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="800">Neon</text>
+<text x="1160" y="218" text-anchor="middle" fill="#a78bfa" font-size="14" font-weight="800">Grok</text>
+<text x="1268" y="218" text-anchor="middle" fill="#fbbf24" font-size="14" font-weight="800">Kimi</text>
+<text x="1376" y="218" text-anchor="middle" fill="#84cc16" font-size="14" font-weight="800">Nemo</text>
+<text x="1484" y="218" text-anchor="middle" fill="#fb7185" font-size="14" font-weight="800">Step5</text>
+<rect x="796" y="230" width="742" height="35" rx="6" fill="#131c2e" fill-opacity="0.55"/>
+<text x="806" y="253" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T01</text>
+<text x="848" y="253" fill="#e2e8f0" font-size="13.5" font-weight="600">SAXPY</text>
+<rect x="1000" y="234" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="253" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">8.35x</text>
+<rect x="1108" y="234" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1158" y="253" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">8.22x</text>
+<rect x="1216" y="234" width="100" height="28" rx="6" fill="#361919"/>
+<text x="1266" y="253" text-anchor="middle" fill="#ef4444" font-size="11.5" font-weight="700" class="mono">POIS</text>
+<rect x="1324" y="234" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1374" y="253" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">3.09x</text>
+<rect x="1432" y="234" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="253" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<text x="806" y="290" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T02</text>
+<text x="848" y="290" fill="#e2e8f0" font-size="13.5" font-weight="600">Sum</text>
+<rect x="1000" y="271" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="290" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">22.5x</text>
+<rect x="1108" y="271" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1158" y="290" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">18.4x</text>
+<rect x="1216" y="271" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1266" y="290" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">18.1x</text>
+<rect x="1324" y="271" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1374" y="290" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1432" y="271" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1482" y="290" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="796" y="304" width="742" height="35" rx="6" fill="#131c2e" fill-opacity="0.55"/>
+<text x="806" y="327" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T03</text>
+<text x="848" y="327" fill="#e2e8f0" font-size="13.5" font-weight="600">Dot</text>
+<rect x="1000" y="308" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="327" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">23.3x</text>
+<rect x="1108" y="308" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1158" y="327" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">17.8x</text>
+<rect x="1216" y="308" width="100" height="28" rx="6" fill="#2e1a12"/>
+<text x="1266" y="327" text-anchor="middle" fill="#fb923c" font-size="11.5" font-weight="700" class="mono">CORR</text>
+<rect x="1324" y="308" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1374" y="327" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1432" y="308" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="327" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<text x="806" y="364" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T04</text>
+<text x="848" y="364" fill="#e2e8f0" font-size="13.5" font-weight="600">SGEMM</text>
+<rect x="1000" y="345" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="364" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">221x</text>
+<rect x="1108" y="345" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1158" y="364" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">192x</text>
+<rect x="1216" y="345" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1266" y="364" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">150x</text>
+<rect x="1324" y="345" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1374" y="364" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1432" y="345" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1482" y="364" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">19.4x</text>
+<rect x="796" y="378" width="742" height="35" rx="6" fill="#131c2e" fill-opacity="0.55"/>
+<text x="806" y="401" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T05</text>
+<text x="848" y="401" fill="#e2e8f0" font-size="13.5" font-weight="600">DGEMM</text>
+<rect x="1000" y="382" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="401" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">43.5x</text>
+<rect x="1108" y="382" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1158" y="401" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1216" y="382" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1266" y="401" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">37.3x</text>
+<rect x="1324" y="382" width="100" height="28" rx="6" fill="#2e1a12"/>
+<text x="1374" y="401" text-anchor="middle" fill="#fb923c" font-size="11.5" font-weight="700" class="mono">CORR</text>
+<rect x="1432" y="382" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="401" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<text x="806" y="438" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T06</text>
+<text x="848" y="438" fill="#e2e8f0" font-size="13.5" font-weight="600">FFT</text>
+<rect x="1000" y="419" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="438" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">55.0x</text>
+<rect x="1108" y="419" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1158" y="438" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">16.1x</text>
+<rect x="1216" y="419" width="100" height="28" rx="6" fill="#2e1a12"/>
+<text x="1266" y="438" text-anchor="middle" fill="#fb923c" font-size="11.5" font-weight="700" class="mono">CORR</text>
+<rect x="1324" y="419" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1374" y="438" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">3.33x</text>
+<rect x="1432" y="419" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="438" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<rect x="796" y="452" width="742" height="35" rx="6" fill="#131c2e" fill-opacity="0.55"/>
+<text x="806" y="475" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T07</text>
+<text x="848" y="475" fill="#e2e8f0" font-size="13.5" font-weight="600">Conv2D</text>
+<rect x="1000" y="456" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="475" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">29.1x</text>
+<rect x="1108" y="456" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1158" y="475" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1216" y="456" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1266" y="475" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1324" y="456" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1374" y="475" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">12.7x</text>
+<rect x="1432" y="456" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="475" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<text x="806" y="512" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T08</text>
+<text x="848" y="512" fill="#e2e8f0" font-size="13.5" font-weight="600">FIR</text>
+<rect x="1000" y="493" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="512" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">723x</text>
+<rect x="1108" y="493" width="100" height="28" rx="6" fill="#2e1a12"/>
+<text x="1158" y="512" text-anchor="middle" fill="#fb923c" font-size="11.5" font-weight="700" class="mono">CORR</text>
+<rect x="1216" y="493" width="100" height="28" rx="6" fill="#331526"/>
+<text x="1266" y="512" text-anchor="middle" fill="#fb7185" font-size="11.5" font-weight="700" class="mono">BUS</text>
+<rect x="1324" y="493" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1374" y="512" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">71.2x</text>
+<rect x="1432" y="493" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="512" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<rect x="796" y="526" width="742" height="35" rx="6" fill="#131c2e" fill-opacity="0.55"/>
+<text x="806" y="549" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T09</text>
+<text x="848" y="549" fill="#e2e8f0" font-size="13.5" font-weight="600">Prefix Sum</text>
+<rect x="1000" y="530" width="100" height="28" rx="6" fill="#281b3d"/>
+<text x="1050" y="549" text-anchor="middle" fill="#c084fc" font-size="11.5" font-weight="700" class="mono">TIME</text>
+<rect x="1108" y="530" width="100" height="28" rx="6" fill="#143d4f" stroke="#a78bfa" stroke-width="2.0"/>
+<text x="1158" y="549" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">5.60x</text>
+<rect x="1216" y="530" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1266" y="549" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1324" y="530" width="100" height="28" rx="6" fill="#281b3d"/>
+<text x="1374" y="549" text-anchor="middle" fill="#c084fc" font-size="11.5" font-weight="700" class="mono">TIME</text>
+<rect x="1432" y="530" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="549" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<text x="806" y="586" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T10</text>
+<text x="848" y="586" fill="#e2e8f0" font-size="13.5" font-weight="600">Sort</text>
+<rect x="1000" y="567" width="100" height="28" rx="6" fill="#3b2509"/>
+<text x="1050" y="586" text-anchor="middle" fill="#f59e0b" font-size="11.5" font-weight="700" class="mono">SIZE</text>
+<rect x="1108" y="567" width="100" height="28" rx="6" fill="#331526"/>
+<text x="1158" y="586" text-anchor="middle" fill="#fb7185" font-size="11.5" font-weight="700" class="mono">BUS</text>
+<rect x="1216" y="567" width="100" height="28" rx="6" fill="#143d4f" stroke="#fbbf24" stroke-width="2.0"/>
+<text x="1266" y="586" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">2.22x</text>
+<rect x="1324" y="567" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1374" y="586" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1432" y="567" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="586" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<rect x="796" y="600" width="742" height="35" rx="6" fill="#131c2e" fill-opacity="0.55"/>
+<text x="806" y="623" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T11</text>
+<text x="848" y="623" fill="#e2e8f0" font-size="13.5" font-weight="600">Histogram</text>
+<rect x="1000" y="604" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="623" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">25.0x</text>
+<rect x="1108" y="604" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1158" y="623" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1216" y="604" width="100" height="28" rx="6" fill="#2e1a12"/>
+<text x="1266" y="623" text-anchor="middle" fill="#fb923c" font-size="11.5" font-weight="700" class="mono">CORR</text>
+<rect x="1324" y="604" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1374" y="623" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">2.92x</text>
+<rect x="1432" y="604" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="623" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<text x="806" y="660" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T12</text>
+<text x="848" y="660" fill="#e2e8f0" font-size="13.5" font-weight="600">Transpose</text>
+<rect x="1000" y="641" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="660" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">11.5x</text>
+<rect x="1108" y="641" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1158" y="660" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">9.44x</text>
+<rect x="1216" y="641" width="100" height="28" rx="6" fill="#331526"/>
+<text x="1266" y="660" text-anchor="middle" fill="#fb7185" font-size="11.5" font-weight="700" class="mono">BUS</text>
+<rect x="1324" y="641" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1374" y="660" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<rect x="1432" y="641" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="660" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<rect x="796" y="674" width="742" height="35" rx="6" fill="#131c2e" fill-opacity="0.55"/>
+<text x="806" y="697" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T13</text>
+<text x="848" y="697" fill="#e2e8f0" font-size="13.5" font-weight="600">N-Body</text>
+<rect x="1000" y="678" width="100" height="28" rx="6" fill="#143d4f" stroke="#38bdf8" stroke-width="2.0"/>
+<text x="1050" y="697" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">354x</text>
+<rect x="1108" y="678" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1158" y="697" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">234x</text>
+<rect x="1216" y="678" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1266" y="697" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">225x</text>
+<rect x="1324" y="678" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1374" y="697" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1432" y="678" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1482" y="697" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<text x="806" y="734" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T14</text>
+<text x="848" y="734" fill="#e2e8f0" font-size="13.5" font-weight="600">SpMV</text>
+<rect x="1000" y="715" width="100" height="28" rx="6" fill="#3b2509"/>
+<text x="1050" y="734" text-anchor="middle" fill="#f59e0b" font-size="11.5" font-weight="700" class="mono">SIZE</text>
+<rect x="1108" y="715" width="100" height="28" rx="6" fill="#143d4f" stroke="#a78bfa" stroke-width="2.0"/>
+<text x="1158" y="734" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">2.81x</text>
+<rect x="1216" y="715" width="100" height="28" rx="6" fill="#3b2509"/>
+<text x="1266" y="734" text-anchor="middle" fill="#f59e0b" font-size="11.5" font-weight="700" class="mono">SIZE</text>
+<rect x="1324" y="715" width="100" height="28" rx="6" fill="#331526"/>
+<text x="1374" y="734" text-anchor="middle" fill="#fb7185" font-size="11.5" font-weight="700" class="mono">BUS</text>
+<rect x="1432" y="715" width="100" height="28" rx="6" fill="#172033"/>
+<text x="1482" y="734" text-anchor="middle" fill="#64748b" font-size="11.5" font-weight="700" class="mono">TOK</text>
+<rect x="796" y="748" width="742" height="35" rx="6" fill="#131c2e" fill-opacity="0.55"/>
+<text x="806" y="771" fill="#94a3b8" font-size="13" font-weight="700" class="mono">T15</text>
+<text x="848" y="771" fill="#e2e8f0" font-size="13.5" font-weight="600">Black-Scholes</text>
+<rect x="1000" y="752" width="100" height="28" rx="6" fill="#10322b" stroke="#34d399" stroke-width="1.0"/>
+<text x="1050" y="771" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="800" class="mono">223x</text>
+<rect x="1108" y="752" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1158" y="771" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1216" y="752" width="100" height="28" rx="6" fill="#143d4f" stroke="#fbbf24" stroke-width="2.0"/>
+<text x="1266" y="771" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800" class="mono">270x</text>
+<rect x="1324" y="752" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1374" y="771" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="1432" y="752" width="100" height="28" rx="6" fill="#2b1620"/>
+<text x="1482" y="771" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="700" class="mono">COMP</text>
+<rect x="48" y="838" width="1504" height="68" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+<text x="76" y="863" fill="#64748b" font-size="11" font-weight="700" letter-spacing="0.8">PEAK SPEEDUP</text>
+<text x="76" y="887" fill="#38bdf8" font-size="15.5" font-weight="700" class="mono">722.95x vs PPE (93.2% Roofline)</text>
+<text x="470" y="863" fill="#64748b" font-size="11" font-weight="700" letter-spacing="0.8">BASELINE NOISE</text>
+<text x="470" y="887" fill="#34d399" font-size="15.5" font-weight="700" class="mono">0.15% Median CV (107/107 Calibrated)</text>
+<text x="910" y="863" fill="#64748b" font-size="11" font-weight="700" letter-spacing="0.8">SILICON &amp; CONTACT</text>
+<text x="910" y="887" fill="#a78bfa" font-size="15.5" font-weight="700" class="mono">PS3 6x SPE · github.com/veniallc/cellbench</text>
+</svg>

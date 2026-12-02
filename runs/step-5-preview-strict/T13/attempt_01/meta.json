@@ -1,0 +1,12 @@
+{
+  "model": "step-5-preview-strict",
+  "task": "T13",
+  "attempt": 1,
+  "ext": "c",
+  "kernel_sha256": "943aa5459f014e29b2aacfd33b1cf4874d2699fe6574b40b8d7ed370b0244c13",
+  "remote_elf": "/opt/cellbench/work/bench/step-5-preview-strict/T13/attempt_01/kernel.elf",
+  "build_status": "fail_compile",
+  "public_pass": false,
+  "status": "fail_compile",
+  "public_speedup_b1": null
+}

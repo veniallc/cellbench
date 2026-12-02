@@ -1,0 +1,10 @@
+{
+  "id": "T13",
+  "public_sizes": [4096],
+  "hidden_range": [1024, 8192],
+  "align": 4,
+  "max_buffer_bytes": 67108864,
+  "flops": "20*N*N",
+  "class": "compute SP",
+  "timeout_s": 60
+}

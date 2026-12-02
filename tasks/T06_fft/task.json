@@ -1,0 +1,11 @@
+{
+  "id": "T06",
+  "public_sizes": [1024, 4096],
+  "public_batch": [1024, 256],
+  "hidden_n_log": [8, 13],
+  "hidden_batch": [64, "1048576/N"],
+  "max_buffer_bytes": 67108864,
+  "flops": "5*N*log2(N)*B",
+  "class": "compute SP",
+  "timeout_s": 30
+}

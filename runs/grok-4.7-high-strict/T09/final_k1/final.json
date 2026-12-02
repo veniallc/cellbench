@@ -1,0 +1,22 @@
+{
+  "model": "grok-4.7-high-strict",
+  "task": "T09",
+  "setting": "k1",
+  "selected_attempt": 1,
+  "kernel_sha256": "9b1b173961f0ed0f28081c08f94f0668242f9f1e0b1143633f92c52f1b598eb1",
+  "status": "pass",
+  "median_speedup_b1": 5.602655,
+  "median_speedup_b0": 6.407857,
+  "median_roofline_pct": 28.5467,
+  "hidden_statuses": [
+    "pass",
+    "pass",
+    "pass"
+  ],
+  "hidden_speedups_b1": [
+    5.621612,
+    5.601659,
+    5.602655
+  ],
+  "timestamp": "2026-12-02T01:18:55Z"
+}

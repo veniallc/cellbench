@@ -1,0 +1,11 @@
+{
+  "id": "T03",
+  "public_sizes": [2097152],
+  "hidden_range": [500000, 2097152],
+  "align": 1,
+  "max_buffer_bytes": 67108864,
+  "flops": "2n",
+  "bytes": "16n",
+  "class": "memory",
+  "timeout_s": 30
+}

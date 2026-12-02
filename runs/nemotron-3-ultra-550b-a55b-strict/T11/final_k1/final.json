@@ -1,0 +1,22 @@
+{
+  "model": "nemotron-3-ultra-550b-a55b-strict",
+  "task": "T11",
+  "setting": "k1",
+  "selected_attempt": 1,
+  "kernel_sha256": "958233caf573b089c7d9bad45676ed8daf6a15c4f98f3582a4ea4e187746cc4b",
+  "status": "pass",
+  "median_speedup_b1": 2.919913,
+  "median_speedup_b0": 3.601017,
+  "median_roofline_pct": 2.2507,
+  "hidden_statuses": [
+    "pass",
+    "pass",
+    "pass"
+  ],
+  "hidden_speedups_b1": [
+    2.919913,
+    2.920966,
+    2.91988
+  ],
+  "timestamp": "2026-12-02T18:01:14Z"
+}

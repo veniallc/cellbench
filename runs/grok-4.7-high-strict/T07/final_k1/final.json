@@ -1,0 +1,11 @@
+{
+  "model": "grok-4.7-high-strict",
+  "task": "T07",
+  "setting": "k1",
+  "selected_attempt": null,
+  "status": "fail_public",
+  "median_speedup_b1": 0.0,
+  "median_speedup_b0": 0.0,
+  "median_roofline_pct": 0.0,
+  "hidden_statuses": []
+}

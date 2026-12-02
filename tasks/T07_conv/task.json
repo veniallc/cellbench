@@ -1,0 +1,10 @@
+{
+  "id": "T07",
+  "public_sizes": [2048],
+  "hidden_range": [512, 2048],
+  "align": 1,
+  "max_buffer_bytes": 67108864,
+  "flops": "18*(H-2)*(W-2)",
+  "class": "memory",
+  "timeout_s": 30
+}

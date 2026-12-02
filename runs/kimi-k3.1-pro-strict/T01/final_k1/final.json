@@ -1,0 +1,22 @@
+{
+  "model": "kimi-k3.1-pro-strict",
+  "task": "T01",
+  "setting": "k1",
+  "selected_attempt": 1,
+  "kernel_sha256": "d05c29ae42b665c6210b459b9207dc6c4529c46621100347742ee81fc25fceee",
+  "status": "fail_poison",
+  "median_speedup_b1": 0.0,
+  "median_speedup_b0": 0.0,
+  "median_roofline_pct": 0.0,
+  "hidden_statuses": [
+    "fail_poison",
+    "fail_poison",
+    "fail_poison"
+  ],
+  "hidden_speedups_b1": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "timestamp": "2026-12-02T05:48:43Z"
+}

@@ -1,0 +1,12 @@
+{
+  "model": "nemotron-3-ultra-550b-a55b-strict",
+  "task": "T13",
+  "attempt": 1,
+  "ext": "c",
+  "kernel_sha256": "339e0ce07b58e4a0d83ab0f830d0dc8404fe7266459f33c199e8536727139b3b",
+  "remote_elf": "/opt/cellbench/work/bench/nemotron-3-ultra-550b-a55b-strict/T13/attempt_01/kernel.elf",
+  "build_status": "fail_compile",
+  "public_pass": false,
+  "status": "fail_compile",
+  "public_speedup_b1": null
+}

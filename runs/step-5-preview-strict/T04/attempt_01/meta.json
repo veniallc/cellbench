@@ -1,0 +1,13 @@
+{
+  "model": "step-5-preview-strict",
+  "task": "T04",
+  "attempt": 1,
+  "ext": "c",
+  "kernel_sha256": "743ea34164211fcf867b3dfa940b95ae8c33dfc955eafd691569ef6e0f722007",
+  "remote_elf": "/opt/cellbench/work/bench/step-5-preview-strict/T04/attempt_01/kernel.elf",
+  "build_status": "pass",
+  "public_pass": true,
+  "status": "pass",
+  "public_speedup_b1": 22.134690758012592,
+  "public_roofline_pct": 5.1108
+}

@@ -1,0 +1,22 @@
+# Phone scratch / run output
+work/
+bundles/
+
+# Build leftovers
+*.o
+*.a
+*.so
+*.elf
+*.out
+core
+
+# Logs
+*.log
+
+# Compiled PS3 harness binary (source is under harness/)
+ps3/bin/cb-harness
+
+# Editor & Python junk
+.DS_Store
+__pycache__/
+*.pyc

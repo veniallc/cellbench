@@ -1,0 +1,13 @@
+{
+  "id": "T14",
+  "public_sizes": [131072],
+  "public_nnz_per_row": 8,
+  "hidden_rows": [32768, 131072],
+  "hidden_nnz_per_row": [1, 32],
+  "align": 1,
+  "max_buffer_bytes": 67108864,
+  "flops": "2*nnz",
+  "bytes": "12*nnz",
+  "class": "memory",
+  "timeout_s": 30
+}

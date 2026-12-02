@@ -1,0 +1,9 @@
+{
+  "id": "T15",
+  "public_sizes": [1048576],
+  "hidden_range": [262144, 1048576],
+  "align": 1,
+  "max_buffer_bytes": 67108864,
+  "class": "speedup",
+  "timeout_s": 60
+}

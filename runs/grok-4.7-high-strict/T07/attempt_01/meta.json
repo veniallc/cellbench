@@ -1,0 +1,12 @@
+{
+  "model": "grok-4.7-high-strict",
+  "task": "T07",
+  "attempt": 1,
+  "ext": "c",
+  "kernel_sha256": "73c73e9c6485ca754aa57b289191e541e9f587481b961c61a3bcc113bddb3368",
+  "remote_elf": "/opt/cellbench/work/bench/grok-4.7-high-strict/T07/attempt_01/kernel.elf",
+  "build_status": "fail_compile",
+  "public_pass": false,
+  "status": "fail_compile",
+  "public_speedup_b1": null
+}

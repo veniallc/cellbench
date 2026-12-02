@@ -1,0 +1,22 @@
+{
+  "model": "step-5-preview-strict",
+  "task": "T04",
+  "setting": "k1",
+  "selected_attempt": 1,
+  "kernel_sha256": "743ea34164211fcf867b3dfa940b95ae8c33dfc955eafd691569ef6e0f722007",
+  "status": "pass",
+  "median_speedup_b1": 19.423943,
+  "median_speedup_b0": 28.706994,
+  "median_roofline_pct": 5.0726,
+  "hidden_statuses": [
+    "pass",
+    "pass",
+    "pass"
+  ],
+  "hidden_speedups_b1": [
+    19.61616,
+    19.423943,
+    13.289566
+  ],
+  "timestamp": "2026-12-02T21:00:29Z"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "T01",
+  "public_sizes": [1048576, 3145728],
+  "hidden_range": [1000000, 3145728],
+  "align": 1,
+  "a": "drawn per rep from the input distribution",
+  "max_buffer_bytes": 67108864,
+  "flops": "2n",
+  "bytes": "12n",
+  "class": "memory",
+  "timeout_s": 30
+}

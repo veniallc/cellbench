@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-neon-high-strict",
+  "task": "T04",
+  "attempt": 1,
+  "ext": "c",
+  "kernel_sha256": "1ecfaf8f068d9a6076ab1dc55105b38e38bacad01e5063a49fa3cf175657b043",
+  "remote_elf": "/opt/cellbench/work/bench/gemini-4-neon-high-strict/T04/attempt_01/kernel.elf",
+  "build_status": "pass",
+  "public_pass": true,
+  "status": "pass",
+  "public_speedup_b1": 341.3052537795166,
+  "public_roofline_pct": 78.8209
+}

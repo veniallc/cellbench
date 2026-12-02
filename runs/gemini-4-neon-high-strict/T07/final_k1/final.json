@@ -1,0 +1,22 @@
+{
+  "model": "gemini-4-neon-high-strict",
+  "task": "T07",
+  "setting": "k1",
+  "selected_attempt": 1,
+  "kernel_sha256": "e846ba01895e935c4082e6b4f2946e583bde4ed116b86caa6ffb60e06dfe8a6f",
+  "status": "pass",
+  "median_speedup_b1": 29.137936,
+  "median_speedup_b0": 103.429021,
+  "median_roofline_pct": 65.8318,
+  "hidden_statuses": [
+    "pass",
+    "pass",
+    "pass"
+  ],
+  "hidden_speedups_b1": [
+    29.070097,
+    29.313382,
+    29.137936
+  ],
+  "timestamp": "2026-12-02T00:02:15Z"
+}

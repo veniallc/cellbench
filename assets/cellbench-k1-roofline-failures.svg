@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940">
+<defs>
+  <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#090d16"/>
+    <stop offset="100%" stop-color="#111827"/>
+  </linearGradient>
+  <style>
+    text { font-family: "Inter", "DejaVu Sans", "Liberation Sans", sans-serif; }
+    .mono { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; }
+  </style>
+</defs>
+<rect width="1600" height="940" fill="url(#bgGrad)"/>
+<text x="48" y="64" fill="#f8fafc" font-size="34" font-weight="800" letter-spacing="-0.5">CellBench v1.0 · PS3 Hardware Roofline &amp; Failure Autopsy</text>
+<rect x="1316" y="34" width="236" height="36" rx="18" fill="#1e293b" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="1434" y="57" text-anchor="middle" fill="#a78bfa" font-size="14" font-weight="700" class="mono">75 REAL-SILICON RUNS</text>
+<text x="48" y="96" fill="#94a3b8" font-size="16" font-weight="500">How close blind one-shot LLMs get to theoretical 2006 PlayStation 3 silicon limits — and the exact hardware traps that kill failing kernels</text>
+<rect x="48" y="124" width="830" height="690" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+<text x="76" y="164" fill="#e2e8f0" font-size="19" font-weight="700">PS3 Hardware Roofline Utilization (%) · Passing Kernels</text>
+<text x="76" y="188" fill="#64748b" font-size="13">Fraction of theoretical 6-SPE compute FLOP/s or XDR DRAM bandwidth reached on unseen hidden sizes</text>
+<rect x="76" y="205" width="12" height="12" rx="3" fill="#38bdf8"/>
+<text x="94" y="216" fill="#cbd5e1" font-size="13" font-weight="600">Neon 4</text>
+<rect x="196" y="205" width="12" height="12" rx="3" fill="#a78bfa"/>
+<text x="214" y="216" fill="#cbd5e1" font-size="13" font-weight="600">Grok 4.7</text>
+<rect x="321" y="205" width="12" height="12" rx="3" fill="#fbbf24"/>
+<text x="339" y="216" fill="#cbd5e1" font-size="13" font-weight="600">Kimi K3.1</text>
+<rect x="456" y="205" width="12" height="12" rx="3" fill="#84cc16"/>
+<text x="474" y="216" fill="#cbd5e1" font-size="13" font-weight="600">Nemotron 3</text>
+<rect x="601" y="205" width="12" height="12" rx="3" fill="#fb7185"/>
+<text x="619" y="216" fill="#cbd5e1" font-size="13" font-weight="600">Step-5</text>
+<line x1="234" y1="238" x2="234" y2="776" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="234" y="796" text-anchor="middle" fill="#64748b" font-size="12" class="mono">0%</text>
+<line x1="374" y1="238" x2="374" y2="776" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="374" y="796" text-anchor="middle" fill="#64748b" font-size="12" class="mono">25%</text>
+<line x1="514" y1="238" x2="514" y2="776" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="514" y="796" text-anchor="middle" fill="#64748b" font-size="12" class="mono">50%</text>
+<line x1="654" y1="238" x2="654" y2="776" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="654" y="796" text-anchor="middle" fill="#64748b" font-size="12" class="mono">75%</text>
+<line x1="794" y1="238" x2="794" y2="776" stroke="#1e293b" stroke-dasharray="4 4"/>
+<text x="794" y="796" text-anchor="middle" fill="#64748b" font-size="12" class="mono">100%</text>
+<rect x="64" y="240" width="798" height="50" rx="6" fill="#131c2e" fill-opacity="0.5"/>
+<text x="76" y="268" fill="#e2e8f0" font-size="13.5" font-weight="700">T08 FIR (SP)</text>
+<rect x="234" y="254" width="521" height="14" rx="3" fill="#38bdf8"/>
+<text x="763" y="267" fill="#38bdf8" font-size="12.5" font-weight="800" class="mono">93.2%</text>
+<rect x="234" y="270" width="50" height="14" rx="3" fill="#84cc16"/>
+<text x="76" y="322" fill="#e2e8f0" font-size="13.5" font-weight="700">T05 DGEMM (DP)</text>
+<rect x="234" y="308" width="496" height="14" rx="3" fill="#38bdf8"/>
+<text x="738" y="321" fill="#38bdf8" font-size="12.5" font-weight="800" class="mono">88.6%</text>
+<rect x="234" y="324" width="429" height="14" rx="3" fill="#fbbf24"/>
+<rect x="64" y="348" width="798" height="50" rx="6" fill="#131c2e" fill-opacity="0.5"/>
+<text x="76" y="376" fill="#e2e8f0" font-size="13.5" font-weight="700">T03 Dot (Mem)</text>
+<rect x="234" y="362" width="428" height="14" rx="3" fill="#38bdf8"/>
+<text x="670" y="375" fill="#38bdf8" font-size="12.5" font-weight="800" class="mono">76.5%</text>
+<rect x="234" y="378" width="327" height="14" rx="3" fill="#a78bfa"/>
+<text x="76" y="430" fill="#e2e8f0" font-size="13.5" font-weight="700">T04 SGEMM (SP)</text>
+<rect x="234" y="408" width="416" height="10" rx="3" fill="#38bdf8"/>
+<text x="658" y="417" fill="#38bdf8" font-size="12.5" font-weight="800" class="mono">74.3%</text>
+<rect x="234" y="420" width="295" height="10" rx="3" fill="#a78bfa"/>
+<rect x="234" y="432" width="228" height="10" rx="3" fill="#fbbf24"/>
+<rect x="234" y="444" width="28" height="10" rx="3" fill="#fb7185"/>
+<rect x="64" y="456" width="798" height="50" rx="6" fill="#131c2e" fill-opacity="0.5"/>
+<text x="76" y="484" fill="#e2e8f0" font-size="13.5" font-weight="700">T02 Sum (Mem)</text>
+<rect x="234" y="468" width="399" height="10" rx="3" fill="#38bdf8"/>
+<text x="641" y="477" fill="#38bdf8" font-size="12.5" font-weight="800" class="mono">71.3%</text>
+<rect x="234" y="480" width="328" height="10" rx="3" fill="#a78bfa"/>
+<rect x="234" y="492" width="322" height="10" rx="3" fill="#fbbf24"/>
+<text x="76" y="538" fill="#e2e8f0" font-size="13.5" font-weight="700">T01 SAXPY (Mem)</text>
+<rect x="234" y="522" width="397" height="10" rx="3" fill="#38bdf8"/>
+<text x="639" y="531" fill="#38bdf8" font-size="12.5" font-weight="800" class="mono">71.0%</text>
+<rect x="234" y="534" width="387" height="10" rx="3" fill="#a78bfa"/>
+<rect x="234" y="546" width="145" height="10" rx="3" fill="#84cc16"/>
+<rect x="64" y="564" width="798" height="50" rx="6" fill="#131c2e" fill-opacity="0.5"/>
+<text x="76" y="592" fill="#e2e8f0" font-size="13.5" font-weight="700">T07 Conv2D (Mem)</text>
+<rect x="234" y="578" width="368" height="14" rx="3" fill="#38bdf8"/>
+<text x="610" y="591" fill="#38bdf8" font-size="12.5" font-weight="800" class="mono">65.8%</text>
+<rect x="234" y="594" width="162" height="14" rx="3" fill="#84cc16"/>
+<text x="76" y="646" fill="#e2e8f0" font-size="13.5" font-weight="700">T13 N-Body (SP)</text>
+<rect x="234" y="630" width="327" height="10" rx="3" fill="#38bdf8"/>
+<text x="569" y="639" fill="#38bdf8" font-size="12.5" font-weight="800" class="mono">58.4%</text>
+<rect x="234" y="642" width="217" height="10" rx="3" fill="#a78bfa"/>
+<rect x="234" y="654" width="209" height="10" rx="3" fill="#fbbf24"/>
+<rect x="64" y="672" width="798" height="50" rx="6" fill="#131c2e" fill-opacity="0.5"/>
+<text x="76" y="700" fill="#e2e8f0" font-size="13.5" font-weight="700">T12 Transpose</text>
+<rect x="234" y="686" width="234" height="14" rx="3" fill="#38bdf8"/>
+<text x="476" y="699" fill="#38bdf8" font-size="12.5" font-weight="800" class="mono">41.9%</text>
+<rect x="234" y="702" width="177" height="14" rx="3" fill="#a78bfa"/>
+<text x="76" y="754" fill="#e2e8f0" font-size="13.5" font-weight="700">T06 FFT (SP)</text>
+<rect x="234" y="738" width="216" height="10" rx="3" fill="#38bdf8"/>
+<text x="458" y="747" fill="#38bdf8" font-size="12.5" font-weight="800" class="mono">38.6%</text>
+<rect x="234" y="750" width="69" height="10" rx="3" fill="#a78bfa"/>
+<rect x="234" y="762" width="12" height="10" rx="3" fill="#84cc16"/>
+<rect x="902" y="124" width="650" height="690" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+<text x="928" y="164" fill="#e2e8f0" font-size="19" font-weight="700">Where 42 Failing Runs Died (Out of 75 Total)</text>
+<text x="928" y="188" fill="#64748b" font-size="13">33 passed all 3 hidden sizes · 42 failed on real Cell/SPE hardware &amp; budget constraints</text>
+<text x="928" y="234" fill="#f8fafc" font-size="15" font-weight="700">SPU Compile / Static Reject</text>
+<text x="1526" y="234" text-anchor="end" fill="#f43f5e" font-size="16" font-weight="800" class="mono">15 / 75</text>
+<rect x="928" y="244" width="590" height="14" rx="4" fill="#1e293b"/>
+<rect x="928" y="244" width="553" height="14" rx="4" fill="#f43f5e"/>
+<text x="928" y="276" fill="#94a3b8" font-size="12">e.g. Grok calling DP-only spu_nmadd on vec_float4; Nemotron inventing spu_st</text>
+<text x="928" y="313" fill="#f8fafc" font-size="15" font-weight="700">32K Reasoning Cap Exceeded</text>
+<text x="1526" y="313" text-anchor="end" fill="#64748b" font-size="16" font-weight="800" class="mono">12 / 75</text>
+<rect x="928" y="323" width="590" height="14" rx="4" fill="#1e293b"/>
+<rect x="928" y="323" width="442" height="14" rx="4" fill="#64748b"/>
+<text x="928" y="355" fill="#94a3b8" font-size="12">Step-5 (11/15) &amp; Nemotron T12 burned 32,768 tokens without writing kernel.c</text>
+<text x="928" y="392" fill="#f8fafc" font-size="15" font-weight="700">Wrong Output (fail_correct)</text>
+<text x="1526" y="392" text-anchor="end" fill="#fb923c" font-size="16" font-weight="800" class="mono">5 / 75</text>
+<rect x="928" y="402" width="590" height="14" rx="4" fill="#1e293b"/>
+<rect x="928" y="402" width="184" height="14" rx="4" fill="#fb923c"/>
+<text x="928" y="434" fill="#94a3b8" font-size="12">Kimi T11 4-lane reduction overflow; Nemotron T05 passed public, failed hidden</text>
+<text x="928" y="471" fill="#f8fafc" font-size="15" font-weight="700">Hardware SIGBUS (Signal 7)</text>
+<text x="1526" y="471" text-anchor="end" fill="#fb7185" font-size="16" font-weight="800" class="mono">4 / 75</text>
+<rect x="928" y="481" width="590" height="14" rx="4" fill="#1e293b"/>
+<rect x="928" y="481" width="147" height="14" rx="4" fill="#fb7185"/>
+<text x="928" y="513" fill="#94a3b8" font-size="12">Misaligned &lt;16B MFC DMA transfers on real PS3 silicon (Grok T10, Kimi T08/12, Nemo T14)</text>
+<text x="928" y="550" fill="#f8fafc" font-size="15" font-weight="700">192 KiB Local Store Cap</text>
+<text x="1526" y="550" text-anchor="end" fill="#f59e0b" font-size="16" font-weight="800" class="mono">3 / 75</text>
+<rect x="928" y="560" width="590" height="14" rx="4" fill="#1e293b"/>
+<rect x="928" y="560" width="110" height="14" rx="4" fill="#f59e0b"/>
+<text x="928" y="592" fill="#94a3b8" font-size="12">Neon missed T14 SpMV by literally 200 bytes (196,808 B) &amp; T10 by 1.6 KiB</text>
+<text x="928" y="629" fill="#f8fafc" font-size="15" font-weight="700">Multi-SPE Barrier Timeout</text>
+<text x="1526" y="629" text-anchor="end" fill="#c084fc" font-size="16" font-weight="800" class="mono">2 / 75</text>
+<rect x="928" y="639" width="590" height="14" rx="4" fill="#1e293b"/>
+<rect x="928" y="639" width="73" height="14" rx="4" fill="#c084fc"/>
+<text x="928" y="671" fill="#94a3b8" font-size="12">Neon T09 &amp; Nemotron T09 (passed public, hung on hidden rep 2)</text>
+<text x="928" y="708" fill="#f8fafc" font-size="15" font-weight="700">Hidden Tail-Poison Catch</text>
+<text x="1526" y="708" text-anchor="end" fill="#ef4444" font-size="16" font-weight="800" class="mono">1 / 75</text>
+<rect x="928" y="718" width="590" height="14" rx="4" fill="#1e293b"/>
+<rect x="928" y="718" width="36" height="14" rx="4" fill="#ef4444"/>
+<text x="928" y="750" fill="#94a3b8" font-size="12">Kimi T01 SAXPY passed public multiples-of-4, caught on unseen hidden tail</text>
+<rect x="48" y="838" width="1504" height="68" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+<text x="76" y="863" fill="#64748b" font-size="11" font-weight="700" letter-spacing="0.8">BEST SILICON EFFICIENCY</text>
+<text x="76" y="887" fill="#38bdf8" font-size="14.5" font-weight="700" class="mono">93.2% SP Roofline (FIR) · 88.6% DP Roofline (DGEMM)</text>
+<text x="650" y="863" fill="#64748b" font-size="11" font-weight="700" letter-spacing="0.8">CLOSEST MISS</text>
+<text x="650" y="887" fill="#f59e0b" font-size="14.5" font-weight="700" class="mono">200 Bytes Over 192 KiB LS Cap (Neon T14 SpMV)</text>
+<text x="1120" y="863" fill="#64748b" font-size="11" font-weight="700" letter-spacing="0.8">BENCHMARK</text>
+<text x="1120" y="887" fill="#a78bfa" font-size="14.5" font-weight="700" class="mono">CellBench v1.0 · github.com/veniallc/cellbench</text>
+</svg>

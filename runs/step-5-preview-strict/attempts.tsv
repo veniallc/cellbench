@@ -1,0 +1,5 @@
+run	task	attempt	status	speedup_vs_B1	roofline_pct	kernel_sha256	timestamp
+step-5-preview-strict	T02	1	fail_compile			1751e3d093d11b9a86d8c275664635c19a95be3458fbdfc8eba205279a4670af	2026-12-02T20:56:44Z
+step-5-preview-strict	T04	1	pass	22.134691	5.1108	743ea34164211fcf867b3dfa940b95ae8c33dfc955eafd691569ef6e0f722007	2026-12-02T20:59:38Z
+step-5-preview-strict	T13	1	fail_compile			943aa5459f014e29b2aacfd33b1cf4874d2699fe6574b40b8d7ed370b0244c13	2026-12-02T21:00:33Z
+step-5-preview-strict	T15	1	fail_compile			00949a635427f0e6638ab54d2c15cd845db45ffed28303c6acf32955b00038ff	2026-12-02T21:00:37Z

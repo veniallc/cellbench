@@ -1,0 +1,10 @@
+{
+  "id": "T10",
+  "public_sizes": [1048576],
+  "hidden_range": [262144, 2097152],
+  "align": 1,
+  "max_buffer_bytes": 67108864,
+  "flops": "n*log2(n)",
+  "class": "speedup",
+  "timeout_s": 60
+}

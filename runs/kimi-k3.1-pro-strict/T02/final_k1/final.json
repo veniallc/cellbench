@@ -1,0 +1,22 @@
+{
+  "model": "kimi-k3.1-pro-strict",
+  "task": "T02",
+  "setting": "k1",
+  "selected_attempt": 1,
+  "kernel_sha256": "bd85fb3f655c1e2525a2f663f95b0938fbeaee0aa482a0324363cfc26c45e5b1",
+  "status": "pass",
+  "median_speedup_b1": 18.089702,
+  "median_speedup_b0": 24.621673,
+  "median_roofline_pct": 57.5577,
+  "hidden_statuses": [
+    "pass",
+    "pass",
+    "pass"
+  ],
+  "hidden_speedups_b1": [
+    13.799698,
+    23.16851,
+    18.089702
+  ],
+  "timestamp": "2026-12-02T05:49:21Z"
+}

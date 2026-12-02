@@ -1,0 +1,13 @@
+{
+  "model": "kimi-k3.1-pro-strict",
+  "task": "T01",
+  "attempt": 1,
+  "ext": "c",
+  "kernel_sha256": "d05c29ae42b665c6210b459b9207dc6c4529c46621100347742ee81fc25fceee",
+  "remote_elf": "/opt/cellbench/work/bench/kimi-k3.1-pro-strict/T01/attempt_01/kernel.elf",
+  "build_status": "pass",
+  "public_pass": true,
+  "status": "pass",
+  "public_speedup_b1": 6.2364780231781465,
+  "public_roofline_pct": 55.10509999999999
+}

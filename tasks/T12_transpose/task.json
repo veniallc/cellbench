@@ -1,0 +1,11 @@
+{
+  "id": "T12",
+  "public_sizes": [2048],
+  "public_rows": [2048],
+  "hidden_range": [512, 2048],
+  "align": 4,
+  "max_buffer_bytes": 67108864,
+  "bytes": "8*r*c",
+  "class": "memory",
+  "timeout_s": 60
+}

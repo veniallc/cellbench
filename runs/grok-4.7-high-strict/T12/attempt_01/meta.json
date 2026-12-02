@@ -1,0 +1,13 @@
+{
+  "model": "grok-4.7-high-strict",
+  "task": "T12",
+  "attempt": 1,
+  "ext": "c",
+  "kernel_sha256": "413f6f059c1b56447b64f9512337908303b38f9053fb911023aa1141282f2a56",
+  "remote_elf": "/opt/cellbench/work/bench/grok-4.7-high-strict/T12/attempt_01/kernel.elf",
+  "build_status": "pass",
+  "public_pass": true,
+  "status": "pass",
+  "public_speedup_b1": 10.168512999999999,
+  "public_roofline_pct": 27.711
+}

@@ -1,0 +1,12 @@
+{
+  "id": "T02",
+  "public_sizes": [4194304],
+  "hidden_range": [1000000, 4194304],
+  "align": 1,
+  "a": "not used",
+  "max_buffer_bytes": 67108864,
+  "flops": "n",
+  "bytes": "4n",
+  "class": "memory",
+  "timeout_s": 30
+}

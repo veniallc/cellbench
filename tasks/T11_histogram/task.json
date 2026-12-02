@@ -1,0 +1,10 @@
+{
+  "id": "T11",
+  "public_sizes": [16777216],
+  "hidden_range": [4000000, 16777216],
+  "align": 1,
+  "max_buffer_bytes": 67108864,
+  "bytes": "n",
+  "class": "memory",
+  "timeout_s": 30
+}
