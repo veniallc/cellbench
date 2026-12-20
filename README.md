@@ -1,5 +1,7 @@
 # CellBench (SPEBench)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Hardware benchmark evaluating how well coding models write Cell Broadband Engine Synergistic Processing Element (SPE) kernels in C/intrinsics (or SPU assembly), compiled with `spu-gcc 9.5.0` and timed on a Sony PlayStation 3 running Arch Linux (`6` user-accessible SPEs, locked harness `1.0.0-rc19`).
 
 ![CellBench k=1 PlayStation 3 SPE Kernel Benchmark Leaderboard](assets/cellbench-k1-leaderboard.png)
@@ -95,6 +97,10 @@ python3 tools/make_charts.py
 
 ## Planned Work
 
-- Additional `k=1` models (Claude, GPT/Codex, DeepSeek, Qwen3-Coder, Mistral Large 4 via direct API)
+- Additional `k=1` models (GPT/Codex, DeepSeek, Qwen3-Coder, Mistral Large 4 via direct API)
 - `k=10` iterative feedback runs (sanitized `spu-gcc` + public PS3 profiler output)
 - Pure SPU assembly (`kernel.s`) track comparing hand-scheduled dual-issue assembly against `spu-gcc -O3`
+
+## License
+
+[MITNC-1.0](LICENSE) (MIT + No Claude, see [the-shop/mitnc](https://github.com/the-shop/mitnc)) — Venia LLC
